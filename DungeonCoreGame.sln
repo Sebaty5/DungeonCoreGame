@@ -1,6 +1,8 @@
 ﻿Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio 2012
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DungeonCoreGame", "DungeonCoreGame.csproj", "{AB81A467-508C-4E1A-8E60-5679896D3FC7}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DungeonCore.Game", "DungeonCore.Game\DungeonCore.Game.csproj", "{AB81A467-508C-4E1A-8E60-5679896D3FC7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DungeonCore.Simulation", "DungeonCore.Simulation\DungeonCore.Simulation.csproj", "{25F920F3-2220-4BEF-B421-E0FAE3C4EC76}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,5 +17,11 @@ Global
 		{AB81A467-508C-4E1A-8E60-5679896D3FC7}.ExportDebug|Any CPU.Build.0 = ExportDebug|Any CPU
 		{AB81A467-508C-4E1A-8E60-5679896D3FC7}.ExportRelease|Any CPU.ActiveCfg = ExportRelease|Any CPU
 		{AB81A467-508C-4E1A-8E60-5679896D3FC7}.ExportRelease|Any CPU.Build.0 = ExportRelease|Any CPU
+		{25F920F3-2220-4BEF-B421-E0FAE3C4EC76}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{25F920F3-2220-4BEF-B421-E0FAE3C4EC76}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{25F920F3-2220-4BEF-B421-E0FAE3C4EC76}.ExportDebug|Any CPU.ActiveCfg = Debug|Any CPU
+		{25F920F3-2220-4BEF-B421-E0FAE3C4EC76}.ExportDebug|Any CPU.Build.0 = Debug|Any CPU
+		{25F920F3-2220-4BEF-B421-E0FAE3C4EC76}.ExportRelease|Any CPU.ActiveCfg = Debug|Any CPU
+		{25F920F3-2220-4BEF-B421-E0FAE3C4EC76}.ExportRelease|Any CPU.Build.0 = Debug|Any CPU
 	EndGlobalSection
 EndGlobal
