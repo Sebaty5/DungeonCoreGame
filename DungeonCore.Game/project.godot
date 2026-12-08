@@ -22,7 +22,7 @@ window/stretch/aspect="expand"
 
 [dotnet]
 
-project/assembly_name="DungeonCoreGame"
+project/assembly_name="DungeonCore.Game"
 project/solution_directory="../"
 
 [physics]
