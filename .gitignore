@@ -1,0 +1,43 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+.import/
+export.cfg
+export_credentials.cfg
+
+# .NET build artifacts
+[Bb]in/
+[Oo]bj/
+.mono/
+*.user
+*.suo
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# Visual Studio
+.vs/
+
+# Visual Studio Code
+.vscode/
+
+# Build exports
+/build/
+/builds/
+/exports/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.log
+
+# Local environment
+.env
+.env.local
+
