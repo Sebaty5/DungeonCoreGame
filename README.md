@@ -27,6 +27,14 @@ Terrain definitions specify three independent movement permissions. `Walkable` a
 
 One world unit equals one tile edge. Tile `(3, 5)` has its center at `(3.5, 5.5)`. Rounding each world coordinate down gives the tile containing that point.
 
+### Map generation
+
+A seed should reproduce the same starting map for a given generator version, settings and content set. Designers should be able to export the generated layout, edit it and load it directly as a story map. The exported layout preserves the chosen terrain even as the generator evolves.
+
+The first generator treats the entire map as one default biome. It carves caves of varying sizes and can leave areas disconnected. Caves may contain pillars, ravines and liquid features.
+
+Later, a biome layer will influence local terrain selection and feature placement. Planned features include ore clusters, lakes and streams of water or other liquids.
+
 ### Biomes, rooms and spawning
 
 A biome groups tiles. A room is a specialized biome that can overlap a natural biome. Room bonuses can depend on the number of tiles in the room, and some rooms require a particular natural biome for construction.
